@@ -1,0 +1,314 @@
+/* :root for variable */
+/* =========================
+   CSS VARIABLES
+========================= */
+
+:root {
+    --charcoal: #50514F;
+    --sea-green: #00A9A5;
+    --snow: #FFFCFF;
+    --amethyst: #38023B;
+    --khaki: #C3B299;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--snow);
+    color: var(--charcoal);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    background-color: var(--snow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1.25rem 7%;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--amethyst);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--charcoal);
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--sea-green);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    display: inline-block;
+    padding: .9rem 1.8rem;
+    border-radius: 10px;
+
+    background-color: var(--sea-green);
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: .3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background-color: var(--amethyst);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    gap: 4rem;
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 4rem auto;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    color: var(--amethyst);
+
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+}
+
+/* =========================
+   ABOUT PREVIEW
+========================= */
+
+.about-preview {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+    gap: 3rem;
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 6rem auto;
+    align-items: center;
+}
+
+.about-preview img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.about-content h2 {
+    color: var(--amethyst);
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.about-content p {
+    margin-bottom: 1rem;
+}
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+section h2 {
+    color: var(--amethyst);
+    text-align: center;
+    font-size: 2.5rem;
+
+    margin-bottom: 2rem;
+}
+
+/* =========================
+   PHOTOGRAPHY GRID
+========================= */
+
+.photography {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 6rem auto;
+}
+
+.photo-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 1.5rem;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    transition: .3s ease;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================
+   PROJECT CARDS
+========================= */
+
+.featured-projects {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 6rem auto;
+}
+
+.project-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 2rem;
+}
+
+.project-card {
+    background-color: var(--khaki);
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+
+    transition: .3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+}
+
+.project-card h3 {
+    color: var(--amethyst);
+    padding: 1rem 1rem .5rem;
+}
+
+.project-card p {
+    padding: 0 1rem 1rem;
+}
+
+.project-card .btn {
+    margin: 0 1rem 1.5rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: var(--amethyst);
+    color: white;
+
+    text-align: center;
+
+    padding: 2rem;
+    margin-top: 6rem;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .about-preview {
+        grid-template-columns: 1fr;
+        text-align: center;
+  
