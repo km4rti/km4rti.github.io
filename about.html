@@ -3,29 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>About Me | Kennedy Martinez</title>
+    <link rel="stylesheet" href="css/about.css">
 </head>
 <body>
+
     <header>
-        <div class="logo">
-            <h1>Kennedy Martinez</h1>
-        </div>
         <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="work.html">Work</a>
-            <a href="contact.html">Contact</a>
+            <h1>Kennedy Martinez</h1>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="work.html">My Work</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
         </nav>
     </header>
-    <main>
-        <section id="about">
+
+ <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>Connect &<br>Capture</h1>
+
+            <a href="#about" class="btn">
+                Learn More
+            </a>
+        </div>
+
+        <div class="hero-photo">
+            <img src="assets/images/Kennedy-headshot.webp" alt="Kennedy Martinez">
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+
+        <div class="about-headshot">
+            <img src="assets/images/Kennedy-Headshot.webp" alt="Headshot">
+        </div>
+
+        <div class="about-content">
+
             <h2>About Me</h2>
-            <p>Welcome to my portfolio! I'm a passionate multimedia creator with a love for visual storytelling and digital content creation.</p>
-        </section>
-    </main>
+
+            <p>
+                Hello! My name is Kennedy Martinez, and I
+                am currently a senior at Texas Tech
+                University studying Creative Media. I am
+                inspired by cinematic stills and try to
+                capture the candid femininity in every moment.
+            </p>
+
+            <a href="work.html" class="btn">
+                See Work
+            </a>
+
+            <p class="location">
+                📍 Based in Lubbock, TX
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Photography Gallery -->
+    <section class="gallery">
+
+        <h2>Photography</h2>
+
+        <div class="gallery-row">
+
+            <img src="assets/images/couple-session.jpg" alt="">
+            <img src="assets/images/editorial-production.jpg" alt="">
+            <img src="assets/images/environmental-portrait.jpg" alt="">
+            <img src="assets/images/fashion-design.jpg" alt="">
+
+        </div>
+
+    </section>
+
+</main>
+
+
     <footer>
-        <p>&copy; 2023 Kennedy Martinez. All rights reserved.</p>
+        <p>&copy; 2026 Kennedy Martinez. All Rights Reserved.</p>
     </footer>
+
 </body>
 </html>

@@ -103,16 +103,14 @@ nav a:hover {
 ========================= */
 
 .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
+    min-height: 75vh;
+    margin: 2rem auto;
+}
 
-    gap: 4rem;
-
-    width: 90%;
-    max-width: 1200px;
-
-    margin: 4rem auto;
+.hero-image img {
+    max-width: 450px;
+    margin: 0 auto;
+    display: block;
 }
 
 .hero-content h1 {
@@ -311,4 +309,132 @@ footer {
     .about-preview {
         grid-template-columns: 1fr;
         text-align: center;
-  
+    }
+
+    :root {
+    --dark-gray: #50514F;
+    --teal: #00A9A5;
+    --white: #FFFCFF;
+    --purple: #38023B;
+    --tan: #C3B299;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--white);
+    color: var(--dark-gray);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--purple);
+    padding: 1rem 2rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: var(--white);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--teal);
+}
+
+.about-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    flex-wrap: wrap;
+}
+
+.about-content {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-content h2 {
+    color: var(--purple);
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+}
+
+.about-content p {
+    margin-bottom: 1.2rem;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-image img {
+    width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.skills {
+    background-color: var(--tan);
+    padding: 4rem 2rem;
+}
+
+.skills h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--purple);
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background-color: var(--white);
+    padding: 1.5rem;
+    width: 280px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.skill-card h3 {
+    color: var(--teal);
+    margin-bottom: 1rem;
+}
+
+footer {
+    background-color: var(--purple);
+    color: var(--white);
+    text-align: center;
+    padding: 1rem;
+}
