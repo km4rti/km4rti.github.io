@@ -25,10 +25,15 @@ html {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     background-color: var(--snow);
     color: var(--charcoal);
-    line-height: 1.6;
+    line-height: 1.7;
+}
+
+main {
+    width: min(1200px, 90%);
+    margin: auto;
 }
 
 /* =========================
@@ -52,6 +57,11 @@ nav {
     align-items: center;
 
     padding: 1.5rem 2rem;
+}
+
+nav a.active {
+    color: var(--sea-green);
+    font-weight: 700;
 }
 
 .logo {
@@ -126,7 +136,159 @@ nav a:hover {
 
 .hero-image img {
     width: 100%;
-    max-width: 350px;
-    display: block;
-    margin: 0 auto;
+    max-width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-preview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    margin: 6rem 0;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+}
+
+.about-content h2 {
+    margin-bottom: 1rem;
+    color: var(--amethyst);
+}
+
+.about-content p {
+    margin-bottom: 1rem;
+}
+
+/* =========================
+   PHOTOGRAPHY SECTION
+========================= */
+
+.photography {
+    margin: 6rem 0;
+}
+
+.photography h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: .3s ease;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================
+   PROJECTS SECTION
+========================= */
+
+.featured-projects {
+    margin: 6rem 0;
+}
+
+.featured-projects h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    transition: .3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.project-card h3,
+.project-card p,
+.project-card .btn {
+    margin: 1rem;
+}
+
+/* =========================
+   FOOTER SECTION
+========================= */
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: var(--amethyst);
+    color: white;
+    margin-top: 4rem;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-content p {
+        margin: 1rem auto 2rem;
+    }
+
+    .about-preview {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
 }
