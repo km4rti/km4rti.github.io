@@ -443,7 +443,7 @@ footer {
     grid-template-columns: 1fr;
     text-align: center;
     }
-    
+
     .hero-text {
         order: 1;
     }
@@ -487,5 +487,95 @@ footer {
 
     .hero-text h1 {
         font-size: 3rem;
+    }
+}
+
+/* ==========================
+   WORK PAGE
+========================== */
+
+/* =========================
+   PAGE HERO
+========================= */
+
+.page-hero {
+    text-align: center;
+    padding: 5rem 2rem;
+    max-width: 800px;
+    margin: auto;
+}
+
+.page-hero h1 {
+    font-size: 4rem;
+    color: var(--amethyst);
+    margin-bottom: 1rem;
+}
+
+.page-hero p {
+    font-size: 1.2rem;
+}
+
+/* =========================
+   PROJECT SHOWCASE
+========================= */
+
+.project-showcase {
+    max-width: 1200px;
+    margin: 5rem auto;
+    padding: 0 2rem;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.project-showcase.reverse {
+    direction: rtl;
+}
+
+.project-showcase.reverse * {
+    direction: ltr;
+}
+
+.project-showcase img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+}
+
+
+.project-info h2 {
+    color: var(--amethyst);
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.project-info p {
+    margin-bottom: 1rem;
+}
+
+.project-role {
+    color: var(--sea-green);
+    font-weight: 600;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .page-hero h1 {
+        font-size: 2.75rem;
+    }
+
+    .project-showcase,
+    .project-showcase.reverse {
+        grid-template-columns: 1fr;
+        text-align: center;
+        direction: ltr;
     }
 }
