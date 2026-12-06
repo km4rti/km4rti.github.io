@@ -734,3 +734,128 @@ footer {
         font-size: 2.5rem;
     }
 }
+
+
+
+/* =========================
+   EDUCATION PAGE
+========================= */
+
+.education-hero {
+    padding-bottom: 2rem;
+}
+
+.education-hero h1 {
+    color: var(--amethyst);
+}
+
+/* EDUCATION CONTENT */
+
+.education-content {
+    max-width: 1200px;
+    margin: 2rem auto 6rem;
+    padding: 0 2rem;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+/* ACADEMIC BACKGROUND CARD */
+
+.education-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+.education-eyebrow {
+    color: var(--sea-green);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: .85rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.education-card h2 {
+    color: var(--amethyst);
+    font-size: 2rem;
+    margin-bottom: .5rem;
+}
+
+.education-degree {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: .5rem;
+}
+
+.education-status {
+    display: inline-block;
+    background: var(--khaki);
+    color: var(--amethyst);
+    padding: .4rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.education-card > p:last-child {
+    line-height: 1.8;
+}
+
+/* CREATIVE INTERESTS */
+
+.education-interests h2 {
+    color: var(--amethyst);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.education-interest-grid {
+    display: grid;
+    gap: 1.2rem;
+}
+
+.education-interest-grid article {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    border-left: 5px solid var(--sea-green);
+}
+
+.education-interest-grid h3 {
+    color: var(--amethyst);
+    margin-bottom: .5rem;
+}
+
+.education-interest-grid p {
+    line-height: 1.7;
+}
+
+/* EDUCATION MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .education-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 0 1.5rem;
+    }
+
+    .education-card {
+        padding: 2rem;
+    }
+
+    .education-card h2,
+    .education-interests h2 {
+        font-size: 1.7rem;
+    }
+
+    .education-hero {
+        padding: 3rem 1.5rem 1rem;
+    }
+}
