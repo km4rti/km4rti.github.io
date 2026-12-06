@@ -859,3 +859,24 @@ footer {
         padding: 3rem 1.5rem 1rem;
     }
 }
+
+/* ACCESSIBILITY: CONTACT PAGE CONTRAST FIX */
+
+/* Active navigation link */
+header a.active,
+header nav a.active,
+.nav-links a.active {
+    color: #006B68;
+}
+
+/* Contact form button */
+.btn {
+    background-color: #006B68;
+    color: #FFFFFF;
+}
+
+/* Button hover state */
+.btn:hover {
+    background-color: #005754;
+    color: #FFFFFF;
+}
