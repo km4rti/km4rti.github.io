@@ -1,4 +1,4 @@
-LIVE URL: [insert final github live URL here]
+LIVE URL: https://km4rti.github.io/
 
 OPTION A
 
@@ -15,3 +15,7 @@ khaki: #C3B299;
 ALL IMAGES ARE MINE
 
 FINAL LIGHTHOUSE SCORES:
+Performance - 100
+Accessibility - 92
+Best Practices - 100
+SEO - 91

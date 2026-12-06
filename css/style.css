@@ -2,6 +2,10 @@
    CSS VARIABLES
 ========================= */
 
+/*=========================
+   AI (COPILOT) WAS USED FOR FORMATTING & SEO/PERFORMANCE UPDATES
+========================= */
+
 :root {
     --charcoal: #50514F;
     --sea-green: #00A9A5;
@@ -728,86 +732,5 @@ footer {
 
     .contact-hero h1 {
         font-size: 2.5rem;
-    }
-}
-
-/* ==========================
-   EDUCATION PAGE
-========================== */
-
-.education-hero {
-    padding-bottom: 2rem;
-}
-
-.education-content {
-    max-width: 1000px;
-    margin: 0 auto 6rem;
-    padding: 0 2rem;
-}
-
-.education-card {
-    background: white;
-    border-left: 6px solid var(--khaki);
-    border-radius: 15px;
-    padding: clamp(1.5rem, 4vw, 3rem);
-    box-shadow: 0 5px 20px rgba(0, 0, 0, .08);
-}
-
-.education-eyebrow {
-    color: var(--amethyst);
-    font-size: .85rem;
-    font-weight: 700;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-}
-
-.education-card h2,
-.education-interests h2 {
-    color: var(--amethyst);
-    margin: .5rem 0;
-    font-size: clamp(1.7rem, 4vw, 2.4rem);
-}
-
-.education-degree {
-    font-size: 1.2rem;
-    font-weight: 700;
-}
-
-.education-status {
-    display: inline-block;
-    margin: .75rem 0 1rem;
-    padding: .2rem .8rem;
-    border-radius: 999px;
-    background: #eee8ef;
-    color: var(--amethyst);
-    font-weight: 600;
-}
-
-.education-interests {
-    margin-top: 3rem;
-}
-
-.education-interest-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.25rem;
-    margin-top: 1.5rem;
-}
-
-.education-interest-grid article {
-    padding: 1.5rem;
-    background: white;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, .06);
-}
-
-.education-interest-grid h3 {
-    color: var(--amethyst);
-    margin-bottom: .5rem;
-}
-
-@media (max-width: 768px) {
-    .education-interest-grid {
-        grid-template-columns: 1fr;
     }
 }
